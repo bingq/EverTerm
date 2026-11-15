@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EverTerm Support</title>
+<style>
+  :root { color-scheme: light dark; --bg: #ffffff; --fg: #1d1d1f; --muted: #6e6e73; --accent: #0b6bcb; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #1c1c1e; --fg: #f5f5f7; --muted: #a1a1a6; --accent: #4da3ff; }
+  }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 -apple-system, system-ui, sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 40px 24px; }
+  h1 { font-size: 30px; }
+  h2 { font-size: 20px; margin-top: 32px; }
+  h3 { font-size: 16px; margin: 20px 0 6px; }
+  a { color: var(--accent); }
+  code { font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <p><a href="index.html">EverTerm</a></p>
+  <h1>EverTerm Support</h1>
+  <p>To report a problem or ask a question, <a href="https://github.com/bingq/EverTerm/issues">open an issue on GitHub</a>.</p>
+
+  <h2>How to report a problem</h2>
+  <ol>
+    <li>Search the existing issues first. Your problem may already be reported.</li>
+    <li>Open a new issue and choose the bug report template.</li>
+    <li>Include:
+      <ul>
+        <li>Edition: App Store or direct download</li>
+        <li>EverTerm version (EverTerm &gt; About EverTerm)</li>
+        <li>macOS version (Apple menu &gt; About This Mac)</li>
+        <li>What you did, what you expected, and what happened</li>
+        <li>Steps to reproduce the problem, if you can</li>
+      </ul>
+    </li>
+    <li>Before you attach a file or paste output, check it. Session history can contain passwords, keys, tokens, or private text. Remove anything private.</li>
+  </ol>
+
+  <h2>FAQ</h2>
+
+  <h3>What is the setup dialog at first launch?</h3>
+  <p>This applies to the App Store edition. EverTerm asks once for access to your files so that your shell and the programs in it can work. Click Continue, then click Grant Access in the Apple window. This gives the shell the same file access that Terminal has. You can change this later with Shell &gt; Remove File Access.</p>
+
+  <h3>Why does macOS ask about Apple Music, Desktop, Documents, or other folders?</h3>
+  <p>Programs you run in EverTerm, such as Claude Code, may look through your home folder. macOS asks on their behalf. EverTerm itself does not open these folders. Click Don't Allow if you do not need that program to use the folder. Click Allow if you do.</p>
+
+  <h3>How do I remove file access?</h3>
+  <p>In the App Store edition, choose Shell &gt; Remove File Access. The next launch asks for access again.</p>
+
+  <h3>The connection dropped. How do I reconnect?</h3>
+  <p>Press ⌘R. EverTerm runs the saved <code>ssh</code>, <code>et</code>, or <code>mosh</code> command again in the same session. If the session has ended, ⌘R opens a new session in the same folder and runs the saved command. The first time, EverTerm shows the command before it runs.</p>
+
+  <h3>How do I get back to my Claude Code session?</h3>
+  <p>Press ⌃⌘R. EverTerm types the saved <code>claude --resume</code> command at the prompt without pressing Enter. Press Enter when you are ready.</p>
+
+  <h3>Where is my session history saved?</h3>
+  <p>In the direct download edition, sessions are saved in <code>~/Library/Application Support/EverTerm/sessions/</code>. In the App Store edition, they are saved in the app's container under <code>~/Library/Containers/</code>. Each session has three files: <code>output.raw</code> (all output), <code>output.txt</code> (the same text without colors or cursor codes), and <code>meta.json</code> (command, folder, times, exit code). To open the folder, choose Shell &gt; Show Session Logs in Finder (⇧⌘L).</p>
+
+  <h3>How do I search my history?</h3>
+  <p>In Terminal, run: <code>grep -r "text" ~/Library/Application\ Support/EverTerm/sessions/*/output.txt</code> (direct download edition). Adjust the path for the App Store edition.</p>
+
+  <h3>The screen looks wrong after a full-screen program.</h3>
+  <p>Choose Shell &gt; Reset Terminal (⌥⌘R). This clears stuck terminal modes. Text that was already drawn in the wrong character set stays until it is redrawn.</p>
+
+  <h3>How do I see the shell history from before EverTerm started?</h3>
+  <p>Hold ⇧ and scroll up in a full-screen app, or press ⇧⌘H. The history is read-only. Press Esc, scroll down past the end, or type to go back.</p>
+</main>
+</body>
+</html>

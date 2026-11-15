@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EverTerm for Mac</title>
+<meta name="description" content="EverTerm is a terminal for macOS that never loses your history.">
+<style>
+  :root { color-scheme: light dark; --bg: #ffffff; --fg: #1d1d1f; --muted: #6e6e73; --accent: #0b6bcb; --btn-fg: #ffffff; --btn-off: #a1a1a6; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #1c1c1e; --fg: #f5f5f7; --muted: #a1a1a6; --accent: #4da3ff; --btn-fg: #111111; --btn-off: #5c5c60; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.5 -apple-system, system-ui, sans-serif; }
+  main { max-width: 640px; margin: 0 auto; padding: 56px 24px 40px; text-align: center; }
+  img.icon { width: 128px; height: 128px; }
+  h1 { font-size: 40px; margin: 16px 0 8px; }
+  p.pitch { color: var(--muted); font-size: 19px; margin: 0 0 32px; }
+  .buttons { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+  .button { display: inline-block; padding: 12px 22px; border-radius: 10px; background: var(--btn-off); color: var(--btn-fg); font-weight: 600; text-decoration: none; cursor: default; }
+  .note { color: var(--muted); font-size: 14px; margin-top: 28px; }
+  nav { margin-top: 48px; font-size: 15px; }
+  nav a { color: var(--accent); margin: 0 10px; }
+  footer { color: var(--muted); font-size: 13px; margin-top: 40px; }
+</style>
+</head>
+<body>
+<main>
+  <img class="icon" src="icon.png" alt="EverTerm app icon" width="128" height="128">
+  <h1>EverTerm</h1>
+  <p class="pitch">A terminal for Mac that never loses your history.</p>
+
+  <div class="buttons">
+    <!-- Later: point the download button to https://github.com/bingq/EverTerm/releases/latest and remove aria-disabled. -->
+    <span class="button" aria-disabled="true">Mac App Store (coming soon)</span>
+    <span class="button" aria-disabled="true">Download for Mac (coming soon)</span>
+  </div>
+  <p class="note">macOS 13 or later.</p>
+
+  <nav>
+    <a href="support.html">Support</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="https://github.com/bingq/EverTerm/issues">Issues</a>
+  </nav>
+
+  <footer>EverTerm is free to download and use. Source code is not public.</footer>
+</main>
+</body>
+</html>
