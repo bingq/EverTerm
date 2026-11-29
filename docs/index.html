@@ -18,6 +18,7 @@
   p.pitch { color: var(--muted); font-size: 19px; margin: 0 0 32px; }
   .buttons { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
   .button { display: inline-block; padding: 12px 22px; border-radius: 10px; background: var(--btn-off); color: var(--btn-fg); font-weight: 600; text-decoration: none; cursor: default; }
+  .button.on { background: var(--accent); cursor: pointer; }
   .note { color: var(--muted); font-size: 14px; margin-top: 28px; }
   nav { margin-top: 48px; font-size: 15px; }
   nav a { color: var(--accent); margin: 0 10px; }
@@ -31,11 +32,9 @@
   <p class="pitch">A terminal for Mac that never loses your history.</p>
 
   <div class="buttons">
-    <!-- Later: point the download button to https://github.com/bingq/EverTerm/releases/latest and remove aria-disabled. -->
-    <span class="button" aria-disabled="true">Mac App Store (coming soon)</span>
-    <span class="button" aria-disabled="true">Download for Mac (coming soon)</span>
+    <a class="button on" href="https://github.com/bingq/EverTerm/releases/latest">Download for Mac</a>
   </div>
-  <p class="note">macOS 13 or later.</p>
+  <p class="note">macOS 13 or later. Apple silicon and Intel. Signed and notarized by Apple.</p>
 
   <nav>
     <a href="support.html">Support</a>

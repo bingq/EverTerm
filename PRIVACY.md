@@ -1,6 +1,6 @@
 # EverTerm Privacy Policy
 
-Effective date: November 15, 2026
+Effective date: November 29, 2026
 
 ## Summary
 
@@ -16,8 +16,8 @@ Commands you run in EverTerm work the same as in any terminal. For example, `ssh
 
 EverTerm keeps two kinds of data on your Mac:
 
-- **Session history.** For each session, EverTerm saves the raw terminal output, a plain text copy, and details such as the command, the folder, the start and end times, and the exit code. These files are in the EverTerm folder under `~/Library/Application Support/EverTerm/sessions/`. In the App Store edition, this folder is inside the app's container under `~/Library/Containers/`.
-- **Settings.** Preferences, and the folder access you grant in the App Store edition, are stored in the app's preferences on your Mac.
+- **Session history.** For each session, EverTerm saves the raw terminal output, a plain text copy, and details such as the command, the folder, the start and end times, and the exit code. These files are in the EverTerm folder under `~/Library/Application Support/EverTerm/sessions/`.
+- **Settings.** Preferences are stored in the app's preferences on your Mac.
 
 You can open, copy, search, or delete these files at any time in Finder. Shell > Show Session Logs in Finder opens the session folder.
 
@@ -26,13 +26,6 @@ You can open, copy, search, or delete these files at any time in Finder. Shell >
 macOS protects some folders, such as Music, Desktop, Documents, Downloads, external drives, network drives, and Photos. When a program you run in EverTerm opens one of these, macOS asks you first. For example, Claude Code may ask for your Music library when it looks through your home folder.
 
 The question comes from macOS on behalf of that program. EverTerm itself does not open these folders. Your answer is yours to choose. Choosing "Don't Allow" is fine unless you need that program to use the folder.
-
-## File access in the App Store edition
-
-The App Store edition runs in the macOS App Sandbox. At first launch, EverTerm asks once for access to your files so that your shell and the programs in it can work. You can change this at any time:
-
-- Shell > Remove File Access removes every folder grant. The next launch asks again.
-- Shell > Grant Folder Access lets you grant one folder at a time.
 
 ## Children
 
