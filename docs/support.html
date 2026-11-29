@@ -54,7 +54,7 @@
   <p>Sessions are saved in <code>~/Library/Application Support/EverTerm/sessions/</code>. Each session has three files: <code>output.raw</code> (all output), <code>output.txt</code> (the same text without colors or cursor codes), and <code>meta.json</code> (command, folder, times, exit code). To open the folder, choose Shell &gt; Show Session Logs in Finder (⇧⌘L).</p>
 
   <h3>How do I search my history?</h3>
-  <p>Type in the box at the top of the sidebar. It matches session names and folders, and from three characters on also the saved output of past sessions in the History section. Double-click a past session to open it again. In Terminal you can also run: <code>grep -r "text" ~/Library/Application\ Support/EverTerm/sessions/*/output.txt</code></p>
+  <p>The box at the top of the sidebar filters sessions by name and folder. To search the saved output, run in Terminal: <code>grep -r "text" ~/Library/Application\ Support/EverTerm/sessions/*/output.txt</code></p>
 
   <h3>The screen looks wrong after a full-screen program.</h3>
   <p>Choose Shell &gt; Reset Terminal (⌥⌘R). This clears stuck terminal modes. Text that was already drawn in the wrong character set stays until it is redrawn.</p>

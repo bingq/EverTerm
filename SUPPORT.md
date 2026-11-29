@@ -28,7 +28,7 @@ After reconnecting, press ⌘R again at the remote prompt. EverTerm types the co
 Sessions are saved in `~/Library/Application Support/EverTerm/sessions/`. Each session has three files: `output.raw` (all output), `output.txt` (the same text without colors or cursor codes), and `meta.json` (command, folder, times, exit code). To open the folder, choose Shell > Show Session Logs in Finder (⇧⌘L).
 
 **How do I search my history?**
-Type in the box at the top of the sidebar. It matches session names and folders, and from three characters on also the saved output of past sessions in the History section. Double-click a past session to open it again. In Terminal you can also run: `grep -r "text" ~/Library/Application\ Support/EverTerm/sessions/*/output.txt`
+The box at the top of the sidebar filters sessions by name and folder. To search the saved output, run in Terminal: `grep -r "text" ~/Library/Application\ Support/EverTerm/sessions/*/output.txt`
 
 **The screen looks wrong after a full-screen program.**
 Choose Shell > Reset Terminal (⌥⌘R). This clears stuck terminal modes. Text that was already drawn in the wrong character set stays until it is redrawn.
