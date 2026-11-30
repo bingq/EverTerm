@@ -2,16 +2,38 @@
 
 EverTerm is a terminal for macOS that never loses your history.
 
-Your shell output is saved on your Mac as it arrives. If the remote host goes away, your scrollback stays on screen. The last screen of a full-screen program, such as Claude Code or vim, is kept above the prompt after the program exits.
+## Why I built it
 
-## Features
+I work on remote machines all day, often with Claude Code running for hours. One day the connection dropped in the middle of a long Claude session. My terminal went blank: the scrollback was gone, mouse and keyboard modes were stuck, and I could not see what Claude had done or get back to it easily.
 
-- **Local scrollback that survives remote drops.** Output is saved on your Mac, so a lost connection does not erase what you saw.
-- **Saved screens of full-screen apps.** When Claude Code or vim exits, the screen it showed stays in the scrollback.
-- **Session sidebar.** Live and ended sessions in one list. Dots show running, dropped, and ended sessions.
-- **⌘R reconnect.** After a dropped connection, runs the saved `ssh`, `et`, or `mosh` command again in the same session. Press ⌘R again at the remote prompt to resume the Claude Code session that was running there.
-- **Restored after a restart.** Quit, update, or restart your Mac: your tabs, their history, and their logs come back.
-- **Session logs.** Every session is saved as raw output and plain text. Open them with Shell > Show Session Logs in Finder (⇧⌘L).
+I wanted a terminal that keeps everything on my own Mac, whatever happens on the other end, and that gets me back to work with one key. EverTerm is that terminal.
+
+## What it does
+
+### Your history stays
+
+- **Saved as it arrives.** Every byte of output is saved on your Mac, so a dropped connection, a crash or a reboot of the remote host does not erase what you saw.
+- **History even inside full-screen apps.** Claude Code and vim take over the whole window and hide the scrollback. In EverTerm the scroll bar still works: drag it, Shift + scroll, or press ⇧⌘H to see the shell history and everything the app has shown so far. You can select and copy across screens.
+- **The last screen is kept.** When a full-screen app exits or its connection drops, the screen it showed stays above the prompt instead of disappearing.
+
+### Sessions you can manage
+
+- **A sidebar of sessions.** Running tabs and tabs waiting to reconnect under Sessions, finished ones under Ended. Coloured dots show which is which, and names follow what runs in each tab, such as Claude Code's task title. Rename any tab.
+- **Restored after a restart.** Quit, update EverTerm or restart your Mac: your tabs, their history and their logs come back, in the same windows.
+- **Several windows.** Move a tab to another window, or open a new one with ⌘N.
+- **Session logs.** Each session is also saved as raw output and plain text, easy to search with `grep`. Shell > Show Session Logs in Finder (⇧⌘L) opens them.
+
+### Back to work with one key
+
+- **⌘R reconnects.** After a dropped connection, ⌘R runs the same `ssh`, `et` or `mosh` command again in the same tab, with the old output still above.
+- **⌘R again resumes Claude Code.** At the remote prompt, a second ⌘R types the command that resumes the Claude Code session that was running in that tab, so you are back in the same conversation. EverTerm will not open one conversation in two tabs at once.
+- **Stuck terminal fixed.** If a program leaves the mouse or keyboard in a strange mode when it dies, EverTerm switches it back, so Ctrl-C works and the prompt stays clean. Shell > Reset Terminal (⌥⌘R) does it by hand.
+
+### Small things
+
+- Cmd + click opens links, including long ones wrapped across lines.
+- Choose the font and size in Settings; View > Bigger and Smaller.
+- Bold text gets a soft accent colour (View > Color Bold Text).
 
 ## Download
 
