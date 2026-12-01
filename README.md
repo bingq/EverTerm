@@ -1,6 +1,8 @@
 # EverTerm
 
-EverTerm is a terminal for macOS that never loses your history.
+EverTerm is a terminal for Mac that keeps every line on your Mac, even when the remote machine goes away.
+
+One key reconnects and resumes Claude Code. Scroll back inside full-screen apps. Nothing to install on the server.
 
 ## Why I built it
 
