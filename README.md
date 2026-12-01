@@ -1,8 +1,8 @@
 # EverTerm
 
-EverTerm is a terminal for Mac that keeps every line on your Mac, even when the remote machine goes away.
+EverTerm is a terminal for Mac. Every line stays on your Mac, even when the remote machine goes away.
 
-One key reconnects and resumes Claude Code. Scroll back inside full-screen apps. Nothing to install on the server.
+Easy session management · Press ⌘R to reconnect and resume Claude Code · Scroll back inside full-screen apps · Tabs come back after a restart
 
 ## Why I built it
 
