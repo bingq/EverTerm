@@ -37,7 +37,7 @@ I wanted a terminal that keeps everything on my own Mac, whatever happens on the
 
 ## Download
 
-[Download EverTerm for Mac](https://github.com/bingq/EverTerm/releases/latest) (Apple silicon and Intel). Signed and notarized, so it opens without the "unidentified developer" warning. Unzip it and move EverTerm to your Applications folder.
+[Download EverTerm for Mac](https://bingq.github.io/EverTerm/EverTerm-1.0.1.zip) (Apple silicon and Intel). Signed and notarized, so it opens without the "unidentified developer" warning. Unzip it and move EverTerm to your Applications folder.
 
 ## Requirements
 
